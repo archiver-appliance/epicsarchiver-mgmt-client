@@ -1,4 +1,4 @@
-astroid==4.4.1
+astroid==4.4.2
 sphinx
 sphinx-copybutton>=0.5.2
 sphinx-click
